@@ -1,0 +1,46 @@
+{
+  "actualizado": "2026-12-29 00:06",
+  "total": 4,
+  "vacantes": [
+    {
+      "titulo": "Químico Farmacéutico Regente (Turno Completo)",
+      "empresa": "Cadena de Farmacias Centro",
+      "ubicacion": "San Salvador",
+      "modalidad": "Presencial",
+      "fuente": "Computrabajo",
+      "fecha": "2026-12-28",
+      "url": "https://sv.computrabajo.com/",
+      "premium": false
+    },
+    {
+      "titulo": "Especialista en Farmacovigilancia y Asuntos Regulatorios",
+      "empresa": "Laboratorio Regional S.A.",
+      "ubicacion": "La Libertad",
+      "modalidad": "Híbrido",
+      "fuente": "Tecoloco",
+      "fecha": "2026-12-28",
+      "url": "https://www.tecoloco.com.sv/",
+      "premium": true
+    },
+    {
+      "titulo": "Consultor Regulatorio SRS (Medio Tiempo)",
+      "empresa": "Droguería del Pacífico",
+      "ubicacion": "Santa Ana",
+      "modalidad": "Remoto",
+      "fuente": "Jooble SV",
+      "fecha": "2026-12-27",
+      "url": "https://sv.jooble.org/",
+      "premium": true
+    },
+    {
+      "titulo": "Regente Farmacéutico de Sucursal",
+      "empresa": "Farmacia Moderna",
+      "ubicacion": "San Miguel",
+      "modalidad": "Presencial",
+      "fuente": "BuscoJobs",
+      "fecha": "2026-12-26",
+      "url": "https://www.buscojobs.com.sv/",
+      "premium": false
+    }
+  ]
+}
